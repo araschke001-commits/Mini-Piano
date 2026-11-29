@@ -19,10 +19,13 @@ PCB:
 ![PCB](<Images/Mini%20Piano%20PCB.png>)
 
 ## 3d Model
-I don't have a case for the Mini Piano so it has the PCB looks, so I am just showing the 3d model from EasyEDA (pro) and the knob for the rotary encoder I made in [Onshape](https://cad.onshape.com/documents/92bb40b0401efe4351ff9080/w/736b99143a63897fee2c3282/e/aefd495508d0e990bfad80b4)
+I don't have a case for the Mini Piano so it has the PCB looks, so I am just showing the 3d model from EasyEDA (pro) and the knob for the rotary encoder I made in [Onshape](https://cad.onshape.com/documents/92bb40b0401efe4351ff9080/w/736b99143a63897fee2c3282/e/aefd495508d0e990bfad80b4).
 
 PCB 3d Model:
 ![PCB 3d Model](<Images/Mini%20Piano%20PCB%203d%20Model.png>)
+
+Knob:
+![Knob](<Images/Knob.png>)
 
 ## Firmware
 I used [Micro Python](Modules/.micropico) for all of my code since I was already using the Raspberry Pi Pico and I already knew how to code in python. I used the [Rotary Module](Modules/rotary.py) with [Rotary IRQ (RP2)](Modules/rotary_irq_rp2.py) to control the rotary encoder better.
