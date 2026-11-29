@@ -19,7 +19,7 @@ PCB:
 ![PCB](<Images/Mini%20Piano%20PCB.png>)
 
 ## 3d Model
-I don't have a case for the Mini Piano so it has the PCB looks, so I am just showing the 3d model from EasyEda (pro).
+I don't have a case for the Mini Piano so it has the PCB looks, so I am just showing the 3d model from EasyEDA (pro) and the knob for the rotary encoder I made in [Onshape](https://cad.onshape.com/documents/92bb40b0401efe4351ff9080/w/736b99143a63897fee2c3282/e/aefd495508d0e990bfad80b4)
 
 PCB 3d Model:
 ![PCB 3d Model](<Images/Mini%20Piano%20PCB%203d%20Model.png>)
