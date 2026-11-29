@@ -5,7 +5,7 @@ A PCB with switches and a speaker on it to make notes when the switches are pres
 - Raspberry Pi Pico 2 SC1631
 - Capacitive Touch Sensors for the keys, with a controller to use less pins
 - Switches to change octave and mode
-- An EC11 rotary encoder to control the volume
+- An EC11 rotary encoder to control the volume (and a knob for it)
 - LED's to represent power, mode, and volume, with a level shifter to regulate power
 - A piezo buzzer to make the notes
 
@@ -46,10 +46,10 @@ You can view the full [BOM](BOM.csv), or you can see this one with less details 
 - 1x EC11 Rotary Encoder
 - 1x Piezo Buzzer
 - 1x PCB (+ PCBA)
-- 3x Surface Mount Neopixel LED's (I'm using PCBA on JLCPCB for it)
+- 3x Surface Mount NeoPixel LED's (I'm using PCBA on JLCPCB for it)
 - 1x AT42 Capacitive Touch Sensor Reader
 - 1x Level Shifter (I'm using PCBA on JLCPCB for it)
-- 3x 3d Printed Keycap (all switches are the same)
+- 1x 3d Printed Rotary Encoder Knob (I'm using PLA)
 
 ## Reviewer Note
 
