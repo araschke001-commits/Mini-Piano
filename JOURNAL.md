@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 2 | 13.53h | 8 |
+| Week 3 | Tier 2 | 13.03h | 8 |
 
 ## Contents
 
@@ -47,7 +47,7 @@ Work session
 
 ### 2026-10-24: In this session, I made some test programs for the different components on my Mini Piano to verify if they work well when I get them and started on the main program to run for all of the components. I
 
-**1h**
+**0.5h** _(1h logged, adjusted by a reviewer)_
 
 In this session, I made some test programs for the different components on my Mini Piano to verify if they work well when I get them and started on the main program to run for all of the components. I had to use some AI to learn some of how the micro python works, but I tried to have it teach me as much as possible rather than copy pasting. I used Hackatime to track the hours, but I had more time on here because of the code I did on my school computer, where hackatime is blocked.
 
@@ -119,6 +119,8 @@ In the timelapse, it shows me designing the keycaps based off of the switches. I
 **2h**
 
 In this session, I swapped out the rotary encoder to one I already had and I made the CAD model of the knob for it.
+
+I deleted the keycaps from Onshape and the repo since I found that the switches were designed to not have any. I found out that the keycaps likely wouldn't hold onto the switch well and then that the switch was designed to have the top part showing as the cap for it instead of one being separate.
 
 First, I switched the rotary encoder symbol and footprint for one that I already had, the EC11E15244G1. It seemed to be almost exactly the same as the one I had before, so neither the schematic or the PCB actually changed much. It was a struggle getting it into EasyEDA though because I couldn't find an LCSC part to match it. I eventually found one to match it though, C255515. This took about 30 minutes.
 
