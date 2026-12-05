@@ -19,7 +19,7 @@ PCB:
 ![PCB](<Images/Mini%20Piano%20PCB.png>)
 
 ## 3d Model
-I don't have a case for the Mini Piano so it has the PCB looks, so I am just showing the 3d model from EasyEDA (pro) and the knob for the rotary encoder I made in [Onshape](https://cad.onshape.com/documents/92bb40b0401efe4351ff9080/w/736b99143a63897fee2c3282/e/aefd495508d0e990bfad80b4).
+I don't have a case for the Mini Piano so it has the PCB looks, so I am just showing the 3d model from EasyEDA (pro) and the knob for the rotary encoder I made in [Onshape](https://cad.onshape.com/documents/92bb40b0401efe4351ff9080/w/736b99143a63897fee2c3282/e/aefd495508d0e990bfad80b4). I realized that the switches didn't need keycaps, so I deleted them from Onshape and this repo.
 
 PCB 3d Model:
 ![PCB 3d Model](<Images/Mini%20Piano%20PCB%203d%20Model.png>)
@@ -53,3 +53,7 @@ You can view the full [BOM](BOM.csv), or you can see this one with less details 
 - 1x AT42 Capacitive Touch Sensor Reader
 - 1x Level Shifter (I'm using PCBA on JLCPCB for it)
 - 1x 3d Printed Rotary Encoder Knob (I'm using PLA)
+
+## Reviewer Note
+- THIS PROJECT IS NOT MEANT TO HAVE KEYCAPS. I removed them because I realized it didn't need them and the switches were designed to not have any.
+- I realize that the LED's are able to be reverse mounted but do not have to be, so I'm top mounting them.
